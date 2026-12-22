@@ -1,0 +1,23 @@
+openapi: 3.0.3
+info:
+  title: Tech Lab API
+  description: State-park reservation and POS demo API.
+  version: 1.0.0
+paths:
+  /health:
+    get:
+      summary: Health check
+      responses:
+        '200':
+          description: Service is up
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  status:
+                    type: string
+                    example: ok
+                  service:
+                    type: string
+                    example: tech-lab-api
