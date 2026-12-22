@@ -15,4 +15,4 @@ Portfolio project: a fictional state-park reservation system with point-of-sale.
 - `infra/` database and hosting setup
 
 ## Status
-Week 1 / Day 1: repo and workflow set up.
+Day 1: repo live, main protected, PR workflow tested.
